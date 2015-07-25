@@ -11,6 +11,6 @@ On Bluetooth Connection:
 > Listen for command to:
 >> Change Animation: 0301, 0302, 0303, 0304, 0305, etc
 >> Change Mode to RGB mode (hopefully implement colorwheel for RGB input)
->> Turn off lanyard (fill_solid(leds,NUM_LEDS, 0x000000);﻿
+>> Turn off lanyard: fill_solid(leds,NUM_LEDS, 0x000000);﻿
 
 
