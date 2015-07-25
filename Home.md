@@ -9,5 +9,6 @@ On boot-up
 On Bluetooth Connection:
 > Set lanyard to special programming animation (not decided yet)
 > Listen for command to:
+>>
 
 
