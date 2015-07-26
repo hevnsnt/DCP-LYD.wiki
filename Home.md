@@ -15,3 +15,6 @@ Here is the Psudo-code for how lanyard should work.  BT/CK1 this should help wit
  * Turn off lanyard: fill_solid(leds,NUM_LEDS, 0x000000);﻿
 
 
+
+
+
